@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Petrov Layer: code and pre-registrations for 'Not Observed Is Not Calm'"
+type: software
+version: "1.0.0"
+date-released: "2026-11-29"
+license: MIT
+authors:
+  - family-names: "Folina"
+    given-names: "Maria-Theodora"
+    affiliation: "Democritus University of Thrace"
+  - family-names: "Folinas"
+    given-names: "Konstantinos"
+    affiliation: "Anatolia College"
+preferred-citation:
+  type: conference-paper
+  title: "Not Observed Is Not Calm: Where Open Sensors Go Blind and How to Verify Alerts for C2"
+  authors:
+    - family-names: "Folina"
+      given-names: "Maria-Theodora"
+    - family-names: "Folinas"
+      given-names: "Konstantinos"
+  collection-title: "International Conference on Military Communication and Information Systems (ICMCIS 2027)"
+  year: 2027
+  notes: "Submitted"

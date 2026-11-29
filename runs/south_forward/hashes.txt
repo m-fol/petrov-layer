@@ -1,0 +1,10 @@
+8a203b84 *configs/real.json
+3920ebb9 *scripts/transfer_south.py
+02b9e2ef *petrov/model.py
+1b60e66e *petrov/rules.py
+a671b8e5 *petrov/baselines.py
+c5df767b *petrov/data.py
+55c46a48 *petrov/schema.py
+89deb5ea *data_pipeline/labels.py
+c709de1f *data_pipeline/build_candidates.py
+9decb8dc *data_pipeline/gee_features.py

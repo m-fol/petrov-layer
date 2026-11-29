@@ -1,0 +1,10 @@
+# data and outputs are not part of the repository (see DATA.md)
+data/
+runs/*
+!runs/*/
+!runs/*/hashes.txt
+label_audit/
+__pycache__/
+*.pyc
+*.bak*
+.env

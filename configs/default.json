@@ -1,0 +1,35 @@
+{
+  "seed": 0,
+  "ensemble_size": 5,
+  "train": {
+    "hidden": 64,
+    "dropout": 0.1,
+    "epochs": 60,
+    "batch_size": 256,
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "modality_dropout": 0.25,
+    "label_smoothing": 0.05,
+    "patience": 8
+  },
+  "split": {
+    "test_frac": 0.2,
+    "val_frac": 0.15,
+    "temporal_holdout_from": null
+  },
+  "rules": {
+    "dnbr_thr": 0.1,
+    "dvv_thr": 1.5,
+    "co_thr": 1.0,
+    "fwi_thr": 0.6,
+    "persist_thr": 0.5
+  },
+  "decision": {
+    "p_escalate": 0.7,
+    "p_indicator": 0.5,
+    "min_corroboration": 2,
+    "min_observability": 0.35,
+    "max_epistemic": 0.15,
+    "max_single_source_dependence": 0.35
+  }
+}

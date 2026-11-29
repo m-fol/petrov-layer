@@ -1,0 +1,14 @@
+2bc29d31 *scripts/confirm_detector.py
+250cd78b *scripts/build_extra_features.py
+c29999c6 *scripts/build_annual_features.py
+8d0828e1 *scripts/worldcover_local.py
+8929f85c *scripts/detector_lean.py
+c709de1f *data_pipeline/build_candidates.py
+1f2e8d40 *data_pipeline/label_preview.py
+89deb5ea *data_pipeline/labels.py
+096cf5ec *scripts/confirm_detector.py
+b47d7a68 *scripts/confirm_prepare.py
+8d0828e1 *scripts/worldcover_local.py
+5a19fb19 *scripts/confirm_detector.py
+bc9ab576 *scripts/confirm_extra.py
+fdaabe8b *scripts/worldcover_cell.py

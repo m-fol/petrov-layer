@@ -1,0 +1,8 @@
+c29999c6 *scripts/build_annual_features.py
+8ca35a1b *scripts/detector_eval2.py
+250cd78b *scripts/build_extra_features.py
+0cec76cd *scripts/build_pixel_points.py
+17db1f7a *data_pipeline/gee_pixel_context.py
+d74b5822 *scripts/assemble_pixel_context.py
+a671b8e5 *petrov/baselines.py
+f3024bdc *scripts/worldcover_local.py

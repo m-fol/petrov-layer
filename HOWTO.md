@@ -13,4 +13,4 @@ Then train and evaluate:
 
     python scripts/run_experiment.py --data data/real_alerts.csv --config configs/real.json --out runs/real_v1
 
-Every other analysis in the paper is a script in `scripts/`, and the first lines of each script show how to run it. The figures come from `scripts/make_paper_figures.py`.
+Every other analysis in the paper is a script in `scripts/`, and the first lines of each script show how to run it. The figures come from `scripts/make_paper_figures.py`, with the map outlines in `scripts/mapdata/` (Natural Earth, public domain).

@@ -3,7 +3,7 @@ data/
 runs/*
 !runs/*/
 !runs/*/hashes.txt
-label_audit/
+/label_audit/
 __pycache__/
 *.pyc
 *.bak*
